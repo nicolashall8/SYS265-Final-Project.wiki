@@ -1,6 +1,7 @@
 ### DC1 & DC2 Configuration Setup
 
 DC1-group4: 172.16.1.12
+
 DC2-group4: 172.16.1.13
 
 
