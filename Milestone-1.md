@@ -24,4 +24,13 @@ dfs2-group4: 172.16.1.161
 
 ### Docker and Mgmt2 Configuration Setup
 
+docker-group4: 172.16.1.5
+
+mgmt2-group4: 172.16.1.160
+
+* Configure network settings: `sudo vi /etc/netplan/00-installer-config.yaml`
+* Apply changes: `sudo netplan apply`
+* Check network settings: `ip addr`
+
+
 
