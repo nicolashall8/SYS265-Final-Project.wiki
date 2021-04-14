@@ -59,6 +59,16 @@ util-group4: 172.16.1.15
 * Configure network settings & change hostname: `nmtui`
 * 
 
+### Mgmt1, W1 & W2 Configuration Setup
+
+Windows 10 
+
+mgmt1-group4: 172.16.1.14
+
+w1-group4: 172.16.1.100
+
+w2-group4: 172.16.1.150
+
 
 
 
