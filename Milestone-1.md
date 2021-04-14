@@ -69,6 +69,8 @@ w1-group4: 172.16.1.100
 
 w2-group4: 172.16.1.150
 
+* Configure network settings: Change adapter options -> Right click adapter -> Properties -> Click IPv4 -> Type in IP, subnet mask, default gateway, and DNS address
+* Join the domain: Control Panel -> System and Security -> Click System -> Under Computer name, domain, and workgroup settings, click Change Settings -> Under Member of, click Domain -> Type in domain name and credentials
 
 
 
