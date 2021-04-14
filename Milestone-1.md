@@ -9,7 +9,7 @@ dc2-group4: 172.16.1.13
 * Configure network settings: Select `8) Network Settings`
 * Install Active Directory on powershell: `Install-WindowsFeature AD-Domain-Services -IncludeManagementTools`
 * Install Forest: `Install-ADDSForest -DomainName group4.local`
-* Join Domain: Select `1) Domain/Workgroup` and enter Domain Administrator credentials and the domain name, group4
+* Join Domain: Select `1) Domain/Workgroup` and enter Domain Administrator credentials and the domain name, group4. Change the system hostname and restart. 
 
 ### DFS1 & DFS2 Configuration Setup
 
@@ -20,3 +20,4 @@ dfs2-group4: 172.16.1.161
 * Setup Administrator password
 * Since it's Server Core, run: `sconfig`
 * Configure network settings: Select `8) Network Settings`
+* Join Domain: Select `1) Domain/Workgroup` and enter Domain Administrator credentials and the domain name, group4. Change the system hostname and restart. 
