@@ -1,11 +1,19 @@
+### FW1 Configuration Setup
+
+PFSense
+
+fw1-group4: 
+
 ### DC1 & DC2 Configuration Setup
+
+Windows Server Core 2019
 
 dc1-group4: 172.16.1.12
 
 dc2-group4: 172.16.1.13
 
 * Setup Administrator password
-* Since it's Server Core, run: `sconfig`
+* Run: `sconfig`
 * Configure network settings: Select `8) Network Settings`
 * Install Active Directory on powershell: `Install-WindowsFeature AD-Domain-Services -IncludeManagementTools`
 * Install Forest: `Install-ADDSForest -DomainName group4.local`
@@ -13,16 +21,20 @@ dc2-group4: 172.16.1.13
 
 ### DFS1 & DFS2 Configuration Setup
 
+Windows Server Core 2019 
+
 dfs1-group4: 172.16.1.162
 
 dfs2-group4: 172.16.1.161
 
 * Setup Administrator password
-* Since it's Server Core, run: `sconfig`
+* Run: `sconfig`
 * Configure network settings: Select `8) Network Settings`
 * Join Domain: Select `1) Domain/Workgroup` and enter Domain Administrator credentials and the domain name, group4. Change the system hostname and restart. 
 
 ### Docker and Mgmt2 Configuration Setup
+
+Ubuntu
 
 docker-group4: 172.16.1.5
 
@@ -31,6 +43,20 @@ mgmt2-group4: 172.16.1.160
 * Configure network settings: `sudo vi /etc/netplan/00-installer-config.yaml`
 * Apply changes: `sudo netplan apply`
 * Check network settings: `ip addr`
+
+### DHCP1, DHCP2, & Util Configuration Setup
+
+CentOS 7
+
+dhcp1-group4: 172.16.1.10
+
+dhcp2-group4: 172.16.1.11
+
+util-group4: 172.16.1.15
+
+* Configure network settings & change hostname: `nmtui`
+* 
+
 
 
 
