@@ -14,3 +14,8 @@ Get-DnsClientCache
 ```
 * The output should look similar to the below screenshot:
 ![](https://user-images.githubusercontent.com/70605672/114789081-8d63bb00-9d50-11eb-8b76-d62b3789aca8.png)
+
+* Now, turn off one of the dc machines, restart w1, and log back in using the domain admin.
+* Run the same commands as above, and your output for Write-Host $env:LOGONSERVER should now output the name of the other dc machine, as shown below.
+![](https://user-images.githubusercontent.com/70605672/114789365-03682200-9d51-11eb-8c8d-bbecf364b18f.png)
+* The DNS services will still operate, as will AD services.
