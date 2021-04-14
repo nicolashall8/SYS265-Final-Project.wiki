@@ -57,7 +57,6 @@ dhcp2-group4: 172.16.1.11
 util-group4: 172.16.1.15
 
 * Configure network settings & change hostname: `nmtui`
-* 
 
 ### Mgmt1, W1 & W2 Configuration Setup
 
