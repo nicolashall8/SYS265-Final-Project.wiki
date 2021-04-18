@@ -1,6 +1,7 @@
 ### Ansible Controller and Nodes Setup
 
 Controller - mgmt2 (172.16.1.160)
+
 Nodes - dhcp1 (172.16.1.10) & dhcp2 (172.16.1.11)
 
 Create privileged deployer accounts on controller and nodes: 
