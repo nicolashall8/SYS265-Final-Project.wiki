@@ -17,10 +17,10 @@ Passwordless SSH file:
 * Copy the public key to nodes: `ssh-copy-id deployer@172.16.1.10` `ssh-copy-id deployer@172.16.1.11`
 
 Add the key and enable passwordless SSH: 
-* eval $(ssh-agent)
-* ssh-add
+* `eval $(ssh-agent)`
+* `ssh-add`
 
 Test Ansible:
-* Create ansible directory: mkdir -p ansible/roles
+* Create ansible directory: `mkdir -p ansible/roles`
 * In ansible directory: `echo 172.16.1.10 >> inventory.txt` & `echo 172.16.1.11 >> inventory.txt`
 * `ansible all -m ping -i inventory.txt`
