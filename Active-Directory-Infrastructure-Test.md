@@ -19,4 +19,10 @@ DFS2:
 ![](https://user-images.githubusercontent.com/70605672/115626433-7e8a8480-a2cb-11eb-89b7-4288ae838822.png)
 
 
-For a Linux Machine (in this case util-group4)
+For a Linux Machine (in this case dhcp1-group4)
+
+Similarly to the Windows Server Core machines, linux machines are fairly simple to test for this.
+* Once logged in, type the command nmtui to bring up the GUI connection editor.
+* Edit the first connection (named something like ens192)
+* When looking at the Search domains section (highlighted in this screenshot for clarity), the domain should be listed
+![](https://user-images.githubusercontent.com/70605672/115627113-73842400-a2cc-11eb-9c1a-96d58b685295.png)
