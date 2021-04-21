@@ -2,7 +2,18 @@
 
 This test is a fairly easy ones, especially for the Windows systems.
 
-For DC1 and DC2, after booting up the system, type in sconfig to get to the configuration page.
-Once on this page, if the system is already part of the domain, you will see something similar to the following:
+For DC1, DC2, DFS1, and DFS2:
+* After booting up the system, type in sconfig to get to the configuration page.
+* Once on this page, if the system is already part of the domain, you will see something similar to the following:
+
+DC1:
 ![](https://user-images.githubusercontent.com/70605672/115625716-78e06f00-a2ca-11eb-9ee7-1fe5c039b492.png)
+
+DC2:
 ![](https://user-images.githubusercontent.com/70605672/115626068-f7d5a780-a2ca-11eb-9268-2c002c1b76ca.png)
+
+DFS1:
+![](https://user-images.githubusercontent.com/70605672/115626319-569b2100-a2cb-11eb-9757-49ec8ed105f6.png)
+
+DFS2:
+![](https://user-images.githubusercontent.com/70605672/115626433-7e8a8480-a2cb-11eb-89b7-4288ae838822.png)
