@@ -17,3 +17,6 @@ DFS1:
 
 DFS2:
 ![](https://user-images.githubusercontent.com/70605672/115626433-7e8a8480-a2cb-11eb-89b7-4288ae838822.png)
+
+
+For a Linux Machine (in this case util-group4)
