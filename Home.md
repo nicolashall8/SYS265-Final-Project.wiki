@@ -22,3 +22,4 @@ RVTM
 | 12 | Use Ansible to install a yum package | [[Ansible Service Test]] |
 | 13 | Use Ansible to add a new Linux local user can be an SSH user or one with a password. | [[Ansible Linux User Test]] |
 | 14 | Use Ansible to add a new Windows domain user. | [[ Ansible Windows User Test ]] |
+| 15 | Create a Project Management Solution and document it | [[Project Management]] |
