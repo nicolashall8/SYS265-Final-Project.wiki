@@ -13,3 +13,4 @@ RVTM
 | 2 | DHCP1 and DHCP2 should provide DHCP services to your LAN. They should also be redundant. Turn off DHCP1 or 2 and ipconfig/release and /renew from W1. | [[Redundant DHCP Test]] |
 | 4 | Util will be a system that you can provision with a new application via MGMT2 and Ansible.  It can also be used to assist in meeting other requirements.  Deploy an application that has not been covered in class to util using an Ansible playbook. | [[Ansible Service Test]] |
 | 5 | MGMT1, DC1, DC2, DFS1, DFS2 and your workstations represent your Active Directory Infrastructure.  Your domain should be your groupname.local.  Join all Windows systems to the domain and at least one of your Linux systems | [[Active Directory Infrastructure Test]] |
+| 9 | Create a Domain Group Policy that applies corporate wallpaper to W1 + W2 + MGMT1 | [[Group Policy: Wallpaper Test]] |
