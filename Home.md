@@ -15,4 +15,5 @@ RVTM
 | 5 | MGMT1, DC1, DC2, DFS1, DFS2 and your workstations represent your Active Directory Infrastructure.  Your domain should be your groupname.local.  Join all Windows systems to the domain and at least one of your Linux systems | [[Active Directory Infrastructure Test]] |
 | 7 | Install docker and a wiki/application of your choice on docker. (NOT WORDPRESS!) | [[Docker Test]] |
 | 9 | Create a Domain Group Policy that applies corporate wallpaper to W1 + W2 + MGMT1 | [[Group Policy: Wallpaper Test]] |
-| 11 | Use Ansible to install a yum package | [[Ansible Service Test]] |
+| 12 | Use Ansible to install a yum package | [[Ansible Service Test]] |
+| 13 | Use Ansible to add a new Linux local user can be an SSH user or one with a password. | [[Ansible Linux User Test]] |
