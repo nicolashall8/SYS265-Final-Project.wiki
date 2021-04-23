@@ -4,4 +4,4 @@
 * Add the wallpaper jpg file to the folder
 * In Active Directory: Create a new OU called Wallpaper Deploy -> Add mgmt1, w1, w2, and Group Four user to Wallpaper Deploy
 * In Group Policy Management: Navigate to Wallpaper Deploy and create a new group policy called Deploy WP -> Edit the GP -> User Configuration -> Administrative Templates -> Desktop -> Open Desktop Wallpaper -> Specify the location of the wallpaper jpg file -> Apply
-* On w1, w2, and mgmt1: `gpresult /Scope Computer /v`
+* On w1, w2, and mgmt1: `gpupdate /force` & `gpresult /Scope Computer /v`
