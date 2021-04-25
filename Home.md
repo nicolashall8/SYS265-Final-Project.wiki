@@ -4,7 +4,7 @@ Welcome to the SYS265-Final-Project wiki!
 
 | VM Name | LAN IP | Description|
 | --------| -------|  --------- |
-| [[fw1]] | 
+| [[fw1]] | 172.16.1.2 | pfSense Firewall |
 
 [[Milestone 1]]
 
