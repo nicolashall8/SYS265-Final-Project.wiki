@@ -1,5 +1,9 @@
 Welcome to the SYS265-Final-Project wiki!
 
+### Network Diagram
+
+![Group_4_Network_Diagram](https://user-images.githubusercontent.com/70605672/116009873-d5ed6500-a5e9-11eb-883e-14afd91a8ec6.png)
+
 ### Final Project VMs
 
 | VM Name | LAN IP | Description|
