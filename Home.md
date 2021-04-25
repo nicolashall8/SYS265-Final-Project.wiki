@@ -1,5 +1,10 @@
 Welcome to the SYS265-Final-Project wiki!
 
+### Final Project VMs
+
+| VM Name | LAN IP | Description|
+| --------| -------|  --------- |
+| fw1 | 
 [[Milestone 1]]
 
 [[Milestone 2]]
