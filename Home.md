@@ -5,18 +5,18 @@ Welcome to the SYS265-Final-Project wiki!
 | VM Name | LAN IP | Description|
 | --------| -------|  --------- |
 | [[fw1]] | 172.16.1.2 | pfSense Firewall |
-| [[dc1]] | 172.16.1.2 | pfSense Firewall |
-| [[dc2]] | 172.16.1.2 | pfSense Firewall |
-| [[dfs1]] | 172.16.1.2 | pfSense Firewall |
-| [[dfs2]] | 172.16.1.2 | pfSense Firewall |
-| [[dhcp1]] | 172.16.1.2 | pfSense Firewall |
-| [[dhcp2]] | 172.16.1.2 | pfSense Firewall |
-| [[util]] | 172.16.1.2 | pfSense Firewall |
-| [[mgmt1]] | 172.16.1.2 | pfSense Firewall |
-| [[mgmt2]] | 172.16.1.2 | pfSense Firewall |
-| [[w1]] | 172.16.1.2 | pfSense Firewall |
-| [[w2]] | 172.16.1.2 | pfSense Firewall |
-| [[docker]] | 172.16.1.2 | pfSense Firewall |
+| [[dc1]] | 172.16.1.12 | Server Core Domain Controller |
+| [[dc2]] | 172.16.1.13 | Server Core Domain Controller |
+| [[dfs1]] | 172.16.1.162 | Server Core File Server |
+| [[dfs2]] | 172.16.1.161 | Server Core File Server |
+| [[dhcp1]] | 172.16.1.10 | CentOS 7 DHCP |
+| [[dhcp2]] | 172.16.1.11 | CentOS 7 DHCP |
+| [[util]] | 172.16.1.104 | CentOS 7 Application Server |
+| [[mgmt1]] | 172.16.1.14 | Server GUI Domain Administration |
+| [[mgmt2]] | 172.16.1.160 | Ubuntu Ansible Controller |
+| [[w1]] | 172.16.1.102 | Windows 10 Workstation |
+| [[w2]] | 172.16.1.101 | Windows 10 Workstation |
+| [[docker]] | 172.16.1.5 | Ubuntu Docker Server |
 
 [[Milestone 1]]
 
