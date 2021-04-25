@@ -4,8 +4,6 @@ Windows Server Core 2019
 
 dc1-group4: 172.16.1.12
 
-dc2-group4: 172.16.1.13
-
 * Setup Administrator password
 * Run: `sconfig`
 * Configure network settings: Select `8) Network Settings`
