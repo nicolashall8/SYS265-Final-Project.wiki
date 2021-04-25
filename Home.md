@@ -5,6 +5,18 @@ Welcome to the SYS265-Final-Project wiki!
 | VM Name | LAN IP | Description|
 | --------| -------|  --------- |
 | [[fw1]] | 172.16.1.2 | pfSense Firewall |
+| [[dc1]] | 172.16.1.2 | pfSense Firewall |
+| [[dc2]] | 172.16.1.2 | pfSense Firewall |
+| [[dfs1]] | 172.16.1.2 | pfSense Firewall |
+| [[dfs2]] | 172.16.1.2 | pfSense Firewall |
+| [[dhcp1]] | 172.16.1.2 | pfSense Firewall |
+| [[dhcp2]] | 172.16.1.2 | pfSense Firewall |
+| [[util]] | 172.16.1.2 | pfSense Firewall |
+| [[mgmt1]] | 172.16.1.2 | pfSense Firewall |
+| [[mgmt2]] | 172.16.1.2 | pfSense Firewall |
+| [[w1]] | 172.16.1.2 | pfSense Firewall |
+| [[w2]] | 172.16.1.2 | pfSense Firewall |
+| [[docker]] | 172.16.1.2 | pfSense Firewall |
 
 [[Milestone 1]]
 
