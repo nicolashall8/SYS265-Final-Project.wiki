@@ -7,3 +7,5 @@ Below is a screenshot of the AD, showing the security group linux-admins, the us
 
 Below is a screenshot showing the linadtest user logged into util and sudoed to root:
 ![](https://user-images.githubusercontent.com/70605672/116831701-e5872380-ab7e-11eb-9ba8-ed6997f18ed2.png)
+
+Video Demo (Timestamp: 8:20): https://drive.google.com/file/d/1sFnT2k4xJxva0j4UBTNaXQl-8sGCxUr5/view?usp=sharing 
