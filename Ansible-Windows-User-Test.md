@@ -1,4 +1,4 @@
-### Ansible Windows Test
+### Ansible Windows User Test
 
 Below is a screenshot of the yml file used to create the windows domain user. This file was run against dc1, one of the domain controllers.
 ![](https://user-images.githubusercontent.com/70605672/116831813-a4dbda00-ab7f-11eb-9570-216997587b80.png)
