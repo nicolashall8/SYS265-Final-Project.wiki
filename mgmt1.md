@@ -28,3 +28,8 @@ For Redundant ADDS:
 * In Active Directory: `Create a new OU called Wallpaper Deploy -> Add mgmt1, w1, w2, and Group Four user to Wallpaper Deploy`
 * In Group Policy Management: `Navigate to Wallpaper Deploy and create a new group policy called Deploy WP -> Edit the GP -> User Configuration -> Administrative Templates -> Desktop -> Open Desktop Wallpaper -> Specify the location of the wallpaper jpg file -> Apply`
 * On w1, w2, and mgmt1: `gpupdate /force` & `gpresult /Scope Computer /v`
+
+### Milestone 3: linux-admins Security Group
+
+To log in as a domain user on a linux machine, you will need to install a few packages, the most important of which is realmd. To install the required packages, run the following command on a linus machine (we ran ours on util)
+` # yum install sssd realmd oddjob oddjob-mkhomedir adcli samba-common samba-common-tools krb5-workstation openldap-clients policycoreutils-python `
