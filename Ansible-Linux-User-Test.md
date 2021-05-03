@@ -8,3 +8,5 @@ The following screenshot shows the command used to run the above yaml file and i
 
 The following screenshot shows a successful login on util using the newly created user:
 ![](https://user-images.githubusercontent.com/70605672/115914274-ba465b00-a43f-11eb-8b92-f7128574d236.png)
+
+Video Demo (Timestamp 3:20): https://drive.google.com/file/d/1sFnT2k4xJxva0j4UBTNaXQl-8sGCxUr5/view?usp=sharing
