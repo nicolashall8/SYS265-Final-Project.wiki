@@ -26,3 +26,5 @@ Similarly to the Windows Server Core machines, linux machines are fairly simple 
 * Edit the first connection (named something like ens192)
 * When looking at the Search domains section (highlighted in this screenshot for clarity), the domain should be listed
 ![](https://user-images.githubusercontent.com/70605672/115627113-73842400-a2cc-11eb-9c1a-96d58b685295.png)
+
+Video Demo: https://drive.google.com/file/d/1AEEXi1JNCRbmNnygeYJ--Tqy63PzOOqo/view?usp=sharing
