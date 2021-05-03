@@ -25,3 +25,19 @@ Test Ansible:
 * Create ansible directory: `mkdir -p ansible/roles`
 * In ansible directory: `echo 172.16.1.10 >> inventory.txt` & `echo 172.16.1.11 >> inventory.txt`
 * `ansible all -m ping -i inventory.txt`
+
+### Milestone 3: Install APT Package with Ansible
+
+The process for installing an APT package with Ansible is a fairly simple one. Below is a screenshot showing the .yml file used to install the apt package, in this case that package is apache2. The package can be edited to be a different package if desired, although for this, the ease of testing apache2 is what led to its utilization.
+
+Below is a screenshot of the playbook used:
+
+![](https://user-images.githubusercontent.com/70605672/116009279-a12bde80-a5e6-11eb-8e9c-60484b4cab45.png)
+
+Below is a screenshot of that playbook being run:
+
+![](https://user-images.githubusercontent.com/70605672/116009253-75105d80-a5e6-11eb-9f7e-41eb64092e99.png)
+
+Below is a screenshot of aptinventory.txt which contains the IP address of docker-group4, the Ubuntu system which we installed Apache on:
+
+![](https://user-images.githubusercontent.com/70605672/116009307-d59f9a80-a5e6-11eb-958c-b930b241f3b0.png)
