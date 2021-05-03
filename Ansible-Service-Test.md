@@ -1,7 +1,8 @@
 ### Ansible Service Test
 
-Using Ansible, we deployed the mySQL service known as MariaDB to Util through the use of a yum install. 
-
+Using Ansible, we deployed the mySQL service known as MariaDB to Util through the use of a yum install.  
+  
+First, you create a yml file in the ansible directory  
 Below is the YAML file used in this process:
 ![](https://user-images.githubusercontent.com/70605672/115630019-59007980-a2d1-11eb-9ea2-da76fda25156.png)
 
