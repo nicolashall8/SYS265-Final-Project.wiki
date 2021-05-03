@@ -39,7 +39,7 @@ RVTM
 | 7 | Install docker and a wiki/application of your choice on docker. (NOT WORDPRESS!) | [[Docker Test]] |
 | 8 | Create a Domain Group Policy that allows W1 + W2 to remote desktop between one another. | [[Group Policy: Remote Test]] |
 | 9 | Create a Domain Group Policy that applies corporate wallpaper to W1 + W2 + MGMT1 | [[Group Policy: Wallpaper Test]] |
-| 10 | Create a Domain group policy that moves W1 and W2 user profiles and home directories to a DFS share | [[Group Policy: DFS Test]] |
+| 10 | Create a Domain group policy that moves W1 and W2 user profiles and home directories to a DFS share | [[Group Policy DFS]] |
 | 11 | Use Ansible to install an apt-package. | [[ Ansible APT Test ]] |
 | 12 | Use Ansible to install a yum package | [[Ansible Service Test]] |
 | 13 | Use Ansible to add a new Linux local user can be an SSH user or one with a password. | [[Ansible Linux User Test]] |
