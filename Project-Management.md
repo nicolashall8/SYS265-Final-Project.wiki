@@ -4,3 +4,5 @@ For our project management, we utilized a Trello board with each requirement and
 ![](https://user-images.githubusercontent.com/70605672/116005980-55256d80-a5d7-11eb-954c-7bc84396f3ac.png)
 
 As you can see, we color coded each card to represent which milestone it belonged to and created individual to-do lists to organize individual tasks.
+
+Link to board: https://trello.com/b/ZTMFY6gj
