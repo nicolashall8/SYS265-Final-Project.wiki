@@ -15,3 +15,5 @@ The IP address returned by that cat matches the IP address of util-group4.
 
 To check that mariadb is up and running on util-group4, you can execute the command ` systemctl status mariadb.service `, which should return something akin to the following screenshot:
 ![](https://user-images.githubusercontent.com/70605672/115630953-ed1f1080-a2d2-11eb-9d10-d90eccbe95bf.png)
+
+Video Demo (Timestamp 3:10): https://drive.google.com/file/d/1sFnT2k4xJxva0j4UBTNaXQl-8sGCxUr5/view?usp=sharing
