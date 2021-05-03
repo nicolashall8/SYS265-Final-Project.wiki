@@ -18,3 +18,5 @@ To show that it works log on again and go to the dfs directory and find the acco
 Go into the folder and then a subfolder and create a text document, if it works then the text document will appear on two separate machines  
 ![final5](https://user-images.githubusercontent.com/70866756/116834056-6ef02300-ab8a-11eb-957e-a15cea8a839f.PNG)  
 ![final6](https://user-images.githubusercontent.com/70866756/116834118-a19a1b80-ab8a-11eb-88fe-bb68f6edb99c.PNG)
+
+Video Demo (Timestamp 4:10): https://drive.google.com/file/d/1sFnT2k4xJxva0j4UBTNaXQl-8sGCxUr5/view?usp=sharing
