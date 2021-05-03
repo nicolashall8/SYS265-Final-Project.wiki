@@ -41,3 +41,11 @@ Below is a screenshot of that playbook being run:
 Below is a screenshot of aptinventory.txt which contains the IP address of docker-group4, the Ubuntu system which we installed Apache on:
 
 ![](https://user-images.githubusercontent.com/70605672/116009307-d59f9a80-a5e6-11eb-958c-b930b241f3b0.png)
+
+### Milestone 3: Ansible Windows User
+
+The process for making a Windows User with ansible is a similar one to installing an APT package. To begin, you will want to run ` ansible-galaxy collection install community.windows ` to install win_domain_user. Win_domain_user is what will be used in the playbook to create a domain user as opposed to a normal system user. The playbook we used for our installation can be seen below:
+
+![](https://user-images.githubusercontent.com/70605672/116831813-a4dbda00-ab7f-11eb-9570-216997587b80.png)
+
+If run successfully on a domain controller (dc1 in our case), you will have created a new windows user and be able to log in on any windows machine on the domain.
