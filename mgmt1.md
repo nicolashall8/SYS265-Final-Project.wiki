@@ -32,4 +32,19 @@ For Redundant ADDS:
 ### Milestone 3: linux-admins Security Group
 
 To log in as a domain user on a linux machine, you will need to install a few packages, the most important of which is realmd. To install the required packages, run the following command on a linus machine (we ran ours on util)
+
 ` # yum install sssd realmd oddjob oddjob-mkhomedir adcli samba-common samba-common-tools krb5-workstation openldap-clients policycoreutils-python `
+
+Once these packages are installed, use the following command format to join realmd on the machine to the domain to allow access.
+
+` realm join --user=[domain user account] [domain name] `
+
+The command we used was ` realm join --user=group4-adm group4.local `
+
+When prompted, enter the password for the domain user. You shouldn't be met with much output, which is a good thing! The next step is to edit the sssd.conf file found in /etc/sssd. Edit the file so it looks like the following.
+
+![](https://user-images.githubusercontent.com/70605672/116838170-710ead80-ab9b-11eb-92e8-5bfbdeb7fa51.png)
+
+To finalize these configurations, restart the sssd service with ` systemctl restart sssd `.
+
+This configuration will allow you to log on to the machine with a domain user account.
