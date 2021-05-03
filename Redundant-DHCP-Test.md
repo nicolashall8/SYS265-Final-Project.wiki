@@ -10,3 +10,5 @@ Note: This works across all systems but documented tests took place only on w1-g
 * Run the command `ipconfig /renew` to renew the IP address with the running DHCP machine.
 * The output for both above commands should look something like the below screenshot.
 ![](https://user-images.githubusercontent.com/70605672/115159130-ae355480-a05f-11eb-9f6c-0f15996deff1.png)
+
+Video Demo (Timestamp 1:45): https://drive.google.com/file/d/1T4kJ8p5yIOuguI1LF0IIBE-1P_bOxrTX/view?usp=sharing
