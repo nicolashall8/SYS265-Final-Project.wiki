@@ -11,3 +11,5 @@ The following screenshot shows W1 with the wallpaper deployed, as well as the gr
 The following screenshot shows W2 with the wallpaper deployed, as well as the group policy in the computer settings:
 
 ![](https://user-images.githubusercontent.com/70605672/115907203-90d50180-a436-11eb-9072-03aad3134444.png)
+
+Video Demo (Timestamp 0:07): https://drive.google.com/file/d/1sFnT2k4xJxva0j4UBTNaXQl-8sGCxUr5/view?usp=sharing
