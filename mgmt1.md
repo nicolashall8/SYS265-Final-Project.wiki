@@ -48,3 +48,11 @@ When prompted, enter the password for the domain user. You shouldn't be met with
 To finalize these configurations, restart the sssd service with ` systemctl restart sssd `.
 
 This configuration will allow you to log on to the machine with a domain user account.
+
+To allow for a specific group to sudo on this linux machine, you will need to complete a few more steps. First of all, create a new security group on one of your domain controllers through server manager (in this case that group is linux-admins). We also created a user, linadtest, to belong solely to this group to test things.
+
+To add this security group to your allowed group of admins for sudoing, you will need to edit the sudoers file found in /etc. Edit /etc/sudoers to look add a section like the one in yellow below.
+
+![](https://user-images.githubusercontent.com/70605672/116838648-1c6c3200-ab9d-11eb-8db1-0bc18f745d31.png)
+
+After adding this line, you will be able to log in and sudo with any users in the declared group.
